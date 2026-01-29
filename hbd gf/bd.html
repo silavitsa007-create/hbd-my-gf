@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>สุขสันต์วันเกิดนะที่รัก 🎂💖</title>
+  <link href="https://fonts.googleapis.com/css2?family=Itim&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Itim', cursive;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: #fff;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    header {
+      padding: 80px 20px;
+    }
+
+    h1 {
+      font-size: 3.5rem;
+      animation: pulse 2s infinite;
+    }
+
+    p {
+      font-size: 1.4rem;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .heart {
+      position: fixed;
+      bottom: -20px;
+      color: pink;
+      font-size: 20px;
+      animation: floatUp 6s linear infinite;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+      transition: transform 0.4s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.1);
+    }
+
+    .message {
+      background: rgba(255,255,255,0.2);
+      margin: 40px auto;
+      padding: 30px;
+      border-radius: 30px;
+      width: 80%;
+    }
+
+    button {
+      background: #ff5e8e;
+      border: none;
+      padding: 15px 30px;
+      border-radius: 30px;
+      font-size: 1.2rem;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #ff2f6e;
+      transform: scale(1.1);
+    }
+
+    @keyframes floatUp {
+      from { transform: translateY(0); opacity: 1; }
+      to { transform: translateY(-100vh); opacity: 0; }
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🎉 สุขสันต์วันเกิดนะที่รัก 🎉</h1>
+  <p>วันนี้เป็นวันที่พิเศษที่สุด เพราะเป็นวันที่คนที่เรารักที่สุดในโลกเกิดมา 💕</p>
+</header>
+
+<section class="message">
+  <h2>💌 ข้อความจากใจ</h2>
+  <p>
+    ขอบคุณที่เข้ามาเป็นรอยยิ้ม เป็นความสุข และเป็นทุกอย่างในชีวิตเรา
+    ขอให้ปีนี้มีแต่สิ่งดีๆ สุขภาพแข็งแรง และมีเราอยู่ข้างๆ เสมอ 🤍
+  </p>
+</section>
+
+<section>
+  <h2>📸 รูปเจ้าของวันพิเศษ</h2>
+  <div class="gallery">
+    <img src="IMG_20260128_144905_212.jpg" alt="memory">
+    <img src="IMG_20260129_234544_614.jpg" alt="memory">
+    <img src="IMG_20260129_234621_735.jpg" alt="memory">
+    <img src="IMG_20260129_234646_598.jpg" alt="memory">
+  </div>
+</section>
+
+<section class="message">
+  <h2>🎁 เซอร์ไพรส์!</h2>
+  <p>กดปุ่มดู 👇</p>
+  <button onclick="showLove()">คลิกเลย 💖</button>
+  <p id="secret" style="display:none; margin-top:20px; font-size:1.5rem;">
+    รักเธอที่สุดในโลกนะ 💕 จะอยู่ด้วยกันไปนานๆ เลย <br>
+    <img src="IMG_20260129_234646_598.jpg" alt="memory">
+  </p>
+</section>
+
+<script>
+  function showLove() {
+    document.getElementById('secret').style.display = 'block';
+  }
+
+  // สร้างหัวใจลอย
+  setInterval(() => {
+    const heart = document.createElement('div');
+    heart.className = 'heart';
+    heart.innerHTML = '💖';
+    heart.style.left = Math.random() * 100 + 'vw';
+    heart.style.fontSize = (Math.random() * 20 + 15) + 'px';
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 6000);
+  }, 300);
+</script>
+
+</body>
+</html>
